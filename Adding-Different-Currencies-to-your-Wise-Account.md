@@ -26,6 +26,10 @@ Make sure you've already registered, have a Wise account up and running, and tha
 ### Adding a currency 
 
 1. Open the Wise app on your phone and log into your account 
+
+![App cover](https://github.com/luisakiefer/techwriting-exercise/blob/main/01%20wise%20cover.jpeg)
+![Login](https://github.com/luisakiefer/techwriting-exercise/blob/main/02%20wise%20login.jpeg)
+
 2. On the top, right below Account, click the '+' sign, where it reads "Open 50+ currencies"
 3. Choose what you want to open (Balance, to spend, receive and send money, or Jar, to save money), and then the currency you want to add
 4. Click add and follow the steps, adding the amount you want. Remember to check the values and fees before clicking 'Continue'
