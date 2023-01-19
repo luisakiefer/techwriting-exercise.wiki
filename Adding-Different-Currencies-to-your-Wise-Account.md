@@ -31,9 +31,23 @@ Make sure you've already registered, have a Wise account up and running, and tha
 ![Login](https://github.com/luisakiefer/techwriting-exercise/blob/main/02%20wise%20login.jpeg)
 
 2. On the top, right below Account, click the '+' sign, where it reads "Open 50+ currencies"
+
+![Open a currency account](https://github.com/luisakiefer/techwriting-exercise/blob/main/03%20wise%20add%20currency.jpg)
+
 3. Choose what you want to open (Balance, to spend, receive and send money, or Jar, to save money), and then the currency you want to add
+
+![Choose your type of account](https://github.com/luisakiefer/techwriting-exercise/blob/main/04%20wise%20balance.jpeg)
+![Choose a currency](https://github.com/luisakiefer/techwriting-exercise/blob/main/05%20wise%20choose%20currency.jpeg)
+
 4. Click add and follow the steps, adding the amount you want. Remember to check the values and fees before clicking 'Continue'
+
+![Follow the steps](https://github.com/luisakiefer/techwriting-exercise/blob/main/06%20wise%20add.jpeg)
+![Add the amount you want](https://github.com/luisakiefer/techwriting-exercise/blob/main/07%20wise%20amount.jpeg)
+
 5. Choose how would you like to pay and make the payment. 
+
+![Choose your payment method](https://github.com/luisakiefer/techwriting-exercise/blob/main/08%20wise%20payment.jpeg)
+
 6. Wait for a few minutes _et voilà_! You can now spend on your chosen currency. 
 
 ## You'll Never Search for Exchange Rates Again
